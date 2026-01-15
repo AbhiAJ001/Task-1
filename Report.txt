@@ -1,0 +1,8 @@
+1. Dataset size: 1000 rows × 8 columns — suitable for ML experiments and academic projects.
+2. Numerical features: Math, Reading, Writing scores (continuous).
+3. Categorical features: Gender, race/ethnicity, parental education, lunch type, test prep.
+4. Binary feature: test preparation course (completed / none).
+5. Ordinal feature: parental level of education (can be ordinal if encoded logically).
+6. Missing values: None — good data quality.
+7. Imbalance: Minor imbalance in gender and test preparation but acceptable.
+8. ML suitability: Suitable for regression (score prediction) and classification (pass/fail, performance level).
